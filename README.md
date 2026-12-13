@@ -1,101 +1,87 @@
-# مدربي: منصة المدربين / Mudarribi Platform
+<div dir="rtl">
 
-![screenshot](docs/screenshot.png)
+# مدربي — منصة المدربين
+
+</div>
+
+# Mudarribi Platform
+
+> **دليل مدربين بحجز وتوصية آلية وتقييمات.**
+>
+> A trainer directory with booking, recommendations and ratings.
+
+<div dir="rtl">
+
+## عن المشروع
+
+منصة بتربط المتدربين بمدربين: دليل مدربين بالتخصص والسعر والتقييم، بحث وتوصية آلية حسب اللي المتدرب كتبه، صفحة لكل مدرب، وحجوزات وتقييمات. موجّهة للمتدربين اللي بيدوروا على مدرب مناسب، وللمدربين اللي عايزين صفحة وحجوزات بدون تعقيد.
+
+</div>
+
+## About
+
+A platform that connects learners with trainers: a directory with specialty, price and rating, search plus an automatic recommendation from what the learner writes, a page per trainer, bookings and ratings. For learners looking for the right trainer and for trainers who want a page and bookings without complexity.
+
+<div dir="rtl">
+
+## لقطات من التطبيق
+
+</div>
+
+<table>
+<tr><td align="center"><img src="docs/screenshots/01-home.png" width="440" alt="Home"><br><sub>الصفحة الرئيسية · Home</sub></td><td align="center"><img src="docs/screenshots/02-recommend.png" width="440" alt="Recommend a trainer"><br><sub>رشّح لي مدرب · Recommend a trainer</sub></td></tr>
+<tr><td align="center"><img src="docs/screenshots/03-trainer.png" width="440" alt="Trainer page"><br><sub>صفحة مدرب · Trainer page</sub></td><td align="center"><img src="docs/screenshots/04-mobile.png" width="440" alt="Mobile view"><br><sub>على الموبايل · Mobile view</sub></td></tr>
+</table>
+
+<div dir="rtl">
+
+## المزايا
+
+- دليل مدربين بالتخصص والسعر والتقييم
+- توصية آلية من نص الطلب
+- صفحة مدرب بتفاصيل وخبرة
+- حجوزات وتقييمات
+- لوحة إدارة وبيانات تجريبية
+- واجهة عربي/إنجليزي
+
+</div>
+
+## Features
+
+- Trainer directory with specialty, price and rating
+- Automatic recommendation from the learner's text
+- A trainer page with details and experience
+- Bookings and ratings
+- Admin panel and demo data
+- Arabic/English UI
+
+<div dir="rtl">
+
+## التشغيل
+
+</div>
+
+```bash
+npm start        # http://localhost:3000
+npm run seed     # demo trainers
+```
+
+<div dir="rtl">
+
+بيانات العرض بتتحمّل من `data/`، و`npm run seed` بيضيف ٦٠ مدرب تجريبي.
+
+</div>
+
+Sample data lives in `data/`; `npm run seed` adds 60 demo trainers.
+
+## Tech stack
+
+Node.js (no external deps), HTML/CSS/JavaScript, JSON storage
 
 ---
 
-## العربية
+<div dir="rtl">
 
-### ما هو المشروع
+الملفات التنفيذية الجاهزة (APK / HTML مبني / ZIP) تُطلب من صاحب المشروع.
 
-منصة تربط المتدربين بمدربين: دليل مدربين بالتخصص والسعر والتقييم، بحث نصي وتوصية آلية، حجوزات، وتقييمات. Node.js بدون حزم خارجية، والبيانات في ملف.
-
-الصورة اللي فوق من التشغيل الفعلي: دليل المدربين بعد تحميل بيانات تجريبية، 60 مدرب بتخصصاتهم وأسعارهم وتقييماتهم.
-
-### اللي بيعمل
-
-- دليل مدربين بعدد 60 مدرب في البيانات التجريبية، مع تخصص وسعر/ساعة ومدينة وسنوات خبرة وتقييم.
-- بحث بالاسم أو المهارة، وفلترة بالتخصص والسعر والتقييم.
-- توصية آلية: تكتب هدفك وميزانيتك فيقترح مدرب (`src/ai.js` و`src/llm.js`، والـ LLM اختياري).
-- حسابات ودخول (`src/auth.js`)، وحجوزات (`src/service.js`)، وتقييمات.
-- بيانات تجريبية: 60 مدرب، 120 متدرب، 1004 حجز، 504 تقييم. بيانات الدخول بتتكتب في `data/credentials.txt`.
-- اختبارات في `test/api.test.js`.
-
-### التشغيل
-
-```bash
-node --disable-warning=ExperimentalWarning src/seed.js      # بيانات تجريبية
-node --disable-warning=ExperimentalWarning src/server.js    # ثم http://localhost:3000
-npm test
-```
-
-كلمة المرور التجريبية واحدة للجميع ومكتوبة في `data/credentials.txt` (مدير، مدربين، متدربين).
-
-### اللي اتجرّب واللي ما اتجرّبش
-
-اتجرّب هنا في 12 ديسمبر 2026 على Node 22.24 لينكس:
-
-- تشغيل `src/seed.js` (طلع 60 مدرب و120 متدرب و1004 حجز و504 تقييم)، ثم تشغيل السيرفر على بورت 3000 وفتح دليل المدربين. الصورة فوق من الجلسة دي.
-
-ما اتجرّبش:
-
-- `npm test` ما اتشغّلش في الجلسة دي.
-- ما اتعملش حجز ولا تقييم من الواجهة، ولا دفع (المنصة ما فيهاش بوابة دفع في هذا البناء).
-- التوصية الآلية بموديل حقيقي ما اتجربتش، مافيش مفتاح ولا مزود.
-- ما اتجرّبش على موبايل.
-
-### الملفات الجاهزة على Drive
-
-Packaged builds and binaries are available from the project owner.
-
-- `mudarribi-platform.zip` نسخة كاملة
-- `mudarribi-screenshots.zip` صور
-
----
-
-## English
-
-### What this is
-
-A platform that connects trainees with trainers: a trainer directory with specialism, price and rating, text search and an automatic recommendation, bookings, and ratings. Node.js with no external packages, data in a file.
-
-The image above is a real run: the trainer directory after loading demo data, 60 trainers with their specialisms, prices and ratings.
-
-### What works
-
-- A directory of 60 trainers in the demo data, with specialism, price per hour, city, years of experience and rating.
-- Search by name or skill, and filters by specialism, price and rating.
-- An automatic recommendation: you write your goal and budget and it suggests a trainer (`src/ai.js` and `src/llm.js`, with the LLM optional).
-- Accounts and sign-in (`src/auth.js`), bookings (`src/service.js`), and ratings.
-- Demo data: 60 trainers, 120 trainees, 1004 bookings, 504 ratings. Credentials are written to `data/credentials.txt`.
-- Tests in `test/api.test.js`.
-
-### How to run
-
-```bash
-node --disable-warning=ExperimentalWarning src/seed.js      # demo data
-node --disable-warning=ExperimentalWarning src/server.js    # then http://localhost:3000
-npm test
-```
-
-The demo password is the same for every account and is written in `data/credentials.txt` (admin, trainers, trainees).
-
-### What was tested and what was not
-
-Tested here on December 12, 2026, on Node 22.24 on Linux:
-
-- Ran `src/seed.js` (it created 60 trainers, 120 trainees, 1004 bookings and 504 ratings), then ran the server on port 3000 and opened the trainer directory. The image above is that session.
-
-Not tested:
-
-- `npm test` was not run in this session.
-- No booking and no rating was made through the interface, and there is no payment gateway in this build.
-- The automatic recommendation was not exercised with a real model; there is no key or provider here.
-- Not tested on a phone.
-
-### Files on Drive
-
-Packaged builds and binaries are available from the project owner.
-
-- `mudarribi-platform.zip`: the full build
-- `mudarribi-screenshots.zip`: screenshots
+</div>
