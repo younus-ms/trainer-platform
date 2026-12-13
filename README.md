@@ -46,7 +46,7 @@ npm test
 
 ### الملفات الجاهزة على Drive
 
-https://drive.google.com/drive/folders/13MNJX13N9Uh-VlqlSRA7xUMb4A2FFEaA
+Packaged builds and binaries are available from the project owner.
 
 - `mudarribi-platform.zip` نسخة كاملة
 - `mudarribi-screenshots.zip` صور
@@ -95,7 +95,7 @@ Not tested:
 
 ### Files on Drive
 
-https://drive.google.com/drive/folders/13MNJX13N9Uh-VlqlSRA7xUMb4A2FFEaA
+Packaged builds and binaries are available from the project owner.
 
 - `mudarribi-platform.zip`: the full build
 - `mudarribi-screenshots.zip`: screenshots
