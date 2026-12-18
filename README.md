@@ -68,11 +68,11 @@ npm run seed     # demo trainers
 
 <div dir="rtl">
 
-بيانات العرض بتتحمّل من `data/`، و`npm run seed` بيضيف ٦٠ مدرب تجريبي.
+`npm run seed` بيعمل قاعدة بيانات تجريبية في `data/` (٦٠ مدرب)، وبيكتب بيانات الدخول بكلمة مرور عشوائية في `data/credentials.txt`. الملفات دي بتتولّد عندك ومش في الريبو.
 
 </div>
 
-Sample data lives in `data/`; `npm run seed` adds 60 demo trainers.
+`npm run seed` creates a demo database in `data/` (60 trainers) and writes the demo logins, with a random password, to `data/credentials.txt`. These files are generated locally and are not in the repo.
 
 ## Tech stack
 
